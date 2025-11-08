@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vlone</title>
+  <meta property="og:description" content="@yu6d" />
+  <meta property="og:image" content="/assets/badges/early_supporter.svg" />
+
+  <link rel="icon" href="assets/badges/early_supporter.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/index.css">
+  <link rel="stylesheet" href="assets/css/card.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.4.1/socket.io.js"></script>
+</head>
+
+<body>
+  <div id="loading">
+    <div></div>
+  </div>
+
+  <div id="entry-overlay" role="dialog" aria-modal="true" aria-label="Clicca per accedere">
+    <div class="overlay-content">
+      <button id="enter-btn">did we do it?</button>
+    </div>
+  </div>
+
+  <video id="bg-video" src="assets/images/background.mp4" loop playsinline preload="auto"></video>
+
+  <div id="wrapper">
+    <div id="card">
+     <!--===== DISCORD PROFILE BANNER | I recommend using an Imgur link (BBCode (Forums) like this: https://i.imgur.com/Jd3KfCU.png =====-->
+      <div id="banner"></div>
+      <div id="user-info">
+        <div id="avatar">
+          <img
+            src=""
+            alt="vlone avatar">
+          <div id="status"></div>
+        </div>
+
+        <!--===== BADGES =====-->
+
+        <div id="badges">
+        </div>
+
+        <!--===== NAME =====-->
+
+        <div id="username"><span></span></div>
+      </div>
+      <hr/>
+
+      <!--===== ABOUT ME =====-->
+
+      <div id="about">
+        <h4>Friends</h4>
+        <p>affy - zero - mav - comic - decimal - kyo - offese - hct - tk</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+
+  <!-- Scripts -->
+  <script src="assets/js/protection.js"></script>
+  <script src="assets/js/socket.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/entry-overlay.js"></script>
+  <script src="assets/js/index.js"></script>
+
+</body>
+
+</html>

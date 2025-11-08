@@ -1,0 +1,35 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="64" fill="#f5f5f5"/>
+  
+  <!-- Seal/dog face -->
+  <!-- Main face shape -->
+  <ellipse cx="64" cy="70" rx="45" ry="40" fill="#e8e8e8"/>
+  
+  <!-- Snout -->
+  <ellipse cx="64" cy="85" rx="25" ry="18" fill="#ffffff"/>
+  
+  <!-- Nose -->
+  <ellipse cx="64" cy="80" rx="8" ry="6" fill="#2c2c2c"/>
+  
+  <!-- Eyes -->
+  <circle cx="52" cy="60" r="8" fill="#2c2c2c"/>
+  <circle cx="76" cy="60" r="8" fill="#2c2c2c"/>
+  
+  <!-- Eye highlights -->
+  <circle cx="54" cy="58" r="2" fill="#ffffff"/>
+  <circle cx="78" cy="58" r="2" fill="#ffffff"/>
+  
+  <!-- Mouth -->
+  <path d="M 64 88 Q 58 95 52 92 Q 64 98 76 92 Q 70 95 64 88" fill="#2c2c2c"/>
+  
+  <!-- Whiskers -->
+  <line x1="35" y1="75" x2="25" y2="73" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="35" y1="82" x2="25" y2="85" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="93" y1="75" x2="103" y2="73" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="93" y1="82" x2="103" y2="85" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Ears -->
+  <ellipse cx="45" cy="45" rx="12" ry="18" fill="#d0d0d0" transform="rotate(-25 45 45)"/>
+  <ellipse cx="83" cy="45" rx="12" ry="18" fill="#d0d0d0" transform="rotate(25 83 45)"/>
+</svg>
